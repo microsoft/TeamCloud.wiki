@@ -1,1 +1,1 @@
-Welcome to the TeamCloud wiki!
+Welcome to the wonderful TeamCloud wiki!
